@@ -1,12 +1,12 @@
 import { desc, eq } from "drizzle-orm";
 import { db } from "@/db";
-import { AnnoncessTable } from "@/db/schema";
+import { AnnoncesTable } from "@/db/schema";
 
 export async function getAnnoncess() {
-  return await db.select().from(AnnoncessTable).orderBy(desc(AnnoncessTable.createdAt));
+  return await db.select().from(AnnoncesTable).orderBy(desc(AnnoncesTable.createdAt));
 }
 
 export async function getAnnonces(id: number) {
-  const Annoncess = await db.select().from(AnnoncessTable).where(eq(AnnoncessTable.id, id));
-  return Annoncess[0];
+  const Annonces = await db.select().from(AnnoncesTable).where(eq(AnnoncesTable.id, id));
+  return Annonces[0];
 }
