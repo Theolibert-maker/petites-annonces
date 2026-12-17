@@ -29,7 +29,10 @@ export default async function HomePage() {
           <li key={annonce.id}>
             <article className="rounded-lg border border-zinc-200 bg-white p-4">
               <h2 className="text-xl font-semibold">
-                <Link href={`/annonces/${annonce.id}`} className="hover:underline">
+                <Link
+                  href={`/annonces/${annonce.id}`}
+                  className="hover:underline"
+                >
                   {annonce.title}
                 </Link>
               </h2>
