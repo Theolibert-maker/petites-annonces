@@ -1,4 +1,4 @@
-# Nom de l'application
+# petites-annonces
 
 Application Next.js + Tailwind CSS + Drizzle ORM + PostgreSQL.
 

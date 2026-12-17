@@ -3,8 +3,8 @@ import Header from "@/components/Header";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nom de l'application",
-  description: "Description de l'application",
+  title: "petites-annonces",
+  description: "publier et consulter des annonces de vente d’objets d’occasion",
 };
 
 export default function RootLayout({
