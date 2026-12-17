@@ -15,7 +15,7 @@ export default async function HomePage() {
       <div className="flex items-center justify-between gap-4">
         <h1 className="text-3xl font-bold">Mes annonces</h1>
         <Link
-          href="/annonces/new"
+          href="/annonce/new"
           className="rounded bg-zinc-900 px-4 py-2 font-semibold text-white hover:bg-zinc-700"
         >
           Ajouter un annonce
@@ -30,7 +30,7 @@ export default async function HomePage() {
             <article className="rounded-lg border border-zinc-200 bg-white p-4">
               <h2 className="text-xl font-semibold">
                 <Link
-                  href={`/annonces/${annonce.id}`}
+                  href={`/annonce/${annonce.id}`}
                   className="hover:underline"
                 >
                   {annonce.title}
